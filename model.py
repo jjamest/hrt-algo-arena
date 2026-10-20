@@ -41,13 +41,26 @@ SECTORS = {
 }
 _SUFFIX_SECTOR = {w: s for s, words in SECTORS.items() for w in words.split()}
 
+_SLOTS = {
+    "SEG": "automated logistics|cloud infrastructure|data analytics|digital payments|enterprise software|"
+           "precision manufacturing|process automation|renewable storage|supply chain optimization|wireless connectivity",
+    "REG": "Asia Pacific|Central Europe|Europe|Latin America|Middle East|North America|Scandinavia|Southeast Asia",
+    "PART": "a global retailer|a leading cloud platform|a major logistics provider|a multinational manufacturer|"
+            "a national infrastructure agency|a top-tier research institute|an international consortium",
+    "CONF": "Annual Industry Forum|Capital Markets Day|Corporate Strategy Symposium|Emerging Markets Forum|"
+            "Global Innovation Summit|Tech Leadership Conference",
+}
+
 _COMPANY = re.compile(r"^(?:[A-Z][\w&.'-]*\s)+")
 
 
 def template(headline: str) -> str:
     rest = _COMPANY.sub("", headline)
     rest = re.sub(r"\$[\d.]+[MBK]", "$X", rest)
-    return re.sub(r"\d+(\.\d+)?%", "N%", rest)
+    rest = re.sub(r"\d+(\.\d+)?%", "N%", rest)
+    for name, words in _SLOTS.items():  # segment/region/partner/venue don't change the effect
+        rest = re.sub(words, name, rest)
+    return rest
 
 
 def company(headline: str) -> str:
@@ -147,8 +160,8 @@ class FinalModel:
             e = rel.get(sector(hl) or "", 0.0) * self.eff.get(template(hl), 0.0)
             if e == 0.0:
                 continue
-            expected += e * vc * np.clip((t - bar + 1) / RAMP, 0, 1)
-            score += e * min(max((bar + RAMP - HALFWAY) / RAMP, 0.0), 1.0)
+            expected += e * vc * np.clip((t - bar + 0.5) / RAMP, 0, 1)
+            score += e * min(max((bar + RAMP - 0.5 - HALFWAY) / RAMP, 0.0), 1.0)
         resid = close - expected
         x = np.array([score, (resid[-1] - resid[0]) / vc, (resid[-1] - resid[-4]) / vc])
         return x, vc, (vc + garman_klass(row)) / 2
