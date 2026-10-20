@@ -1,0 +1,6 @@
+{
+  "feature_set": "core",
+  "alpha": 1.0,
+  "risk_penalty": 0.1,
+  "effect_shrinkage": 5.0
+}

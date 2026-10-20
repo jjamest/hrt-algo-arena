@@ -1,0 +1,35 @@
+{
+  "rows": 10000,
+  "missing_values": 0,
+  "positive_fraction": 0.3973,
+  "distribution": {
+    "count": 10000.0,
+    "mean": 0.016508645772557815,
+    "std": 19.482603578368238,
+    "min": -91.76146880773416,
+    "1%": -48.00060668503021,
+    "5%": -31.59213624368657,
+    "50%": -2.294435524096811,
+    "95%": 33.3657989054972,
+    "99%": 50.83289482066064,
+    "max": 147.4641996211637
+  },
+  "lag_correlations": {
+    "1": 8.302852504793284e-05,
+    "2": 0.00039067465453783884,
+    "5": -0.019262766251968946,
+    "10": -0.009314599475273858,
+    "50": -0.011553232865170583,
+    "100": -0.006808133019916504
+  },
+  "session_id_correlation": 0.015975151147685173,
+  "feature_correlations": {
+    "good": 0.7563184688829396,
+    "bad": -0.6529255581316764,
+    "neutral": -0.03338168673128262,
+    "volatility": 0.0753629397176049,
+    "prediction": 1.0
+  },
+  "matches_existing_sentiment_ridge": true,
+  "interpretation": "Predictions are positions in basis-point units, not target labels. OOS realized returns are unavailable. Session IDs are not a time series and are never model inputs."
+}

@@ -1,0 +1,17 @@
+Training sentiment_svr...
+Wrote 10000 predictions to /Users/mike/algoarean/predictions_sentiment_svr.csv.
+Upload this file on the challenge page in arcade to score it out-of-sample. 
+Uploads are limited (see the challenge page), so make them count!
+READY: artifacts/sentiment_svr.joblib, predictions_sentiment_svr.csv; holdout Sharpe 3.336
+Training magnitude_svr...
+Wrote 10000 predictions to /Users/mike/algoarean/predictions_magnitude_svr.csv.
+Upload this file on the challenge page in arcade to score it out-of-sample. 
+Uploads are limited (see the challenge page), so make them count!
+READY: artifacts/magnitude_svr.joblib, predictions_magnitude_svr.csv; holdout Sharpe 3.275
+                  alpha  cv_sharpe  holdout_sharpe  holdout_correlation  holdout_mse  feature_count
+model                                                                                              
+sentiment_ridge  0.0001   2.960194        3.308882             0.226288     0.000083              3
+magnitude_ridge  0.0001   2.959597        3.206658             0.219594     0.000083             12
+lightgbm            NaN   2.812014        3.031665             0.209348     0.000083             12
+sentiment_svr       NaN   2.880373        3.336220             0.229495     0.000083              3
+magnitude_svr       NaN   2.748631        3.274797             0.227487     0.000083             12

@@ -1,0 +1,47 @@
+[
+  {
+    "headline": "Company reports a loss of 40",
+    "category": "routine_other",
+    "direction": -1,
+    "amount": -40.0,
+    "percent_points": 0.0,
+    "usd_millions": 0.0,
+    "matched_template": false
+  },
+  {
+    "headline": "Company adds 40",
+    "category": "routine_other",
+    "direction": 1,
+    "amount": 40.0,
+    "percent_points": 0.0,
+    "usd_millions": 0.0,
+    "matched_template": false
+  },
+  {
+    "headline": "Company reports a loss of 12%",
+    "category": "routine_other",
+    "direction": -1,
+    "amount": 0.0,
+    "percent_points": -12.0,
+    "usd_millions": 0.0,
+    "matched_template": false
+  },
+  {
+    "headline": "Company secures $500M contract with a global retailer",
+    "category": "contracts_partnerships",
+    "direction": 1,
+    "amount": 0.0,
+    "percent_points": 0.0,
+    "usd_millions": 500.0,
+    "matched_template": true
+  },
+  {
+    "headline": "Company announces $1.2B share buyback program",
+    "category": "capital_allocation",
+    "direction": 1,
+    "amount": 0.0,
+    "percent_points": 0.0,
+    "usd_millions": 1200.0,
+    "matched_template": true
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "ins_bars.parquet": {
+    "primary_sha256": "32dc426a6078c77d60fcf4b403677c3ba4030247e4573784f7345e80f8e25960",
+    "reference_sha256": "32dc426a6078c77d60fcf4b403677c3ba4030247e4573784f7345e80f8e25960",
+    "match": true
+  },
+  "ins_headlines.parquet": {
+    "primary_sha256": "36a86dd2c82c8d252f3020e5f7a2bd248c6112200f5ceb26f872232ae560a4c0",
+    "reference_sha256": "36a86dd2c82c8d252f3020e5f7a2bd248c6112200f5ceb26f872232ae560a4c0",
+    "match": true
+  },
+  "ins_returns.parquet": {
+    "primary_sha256": "91090a33d6b4d360fa856d71bec39f73ecefd88bdc4250a0f5b47f602abdda3c",
+    "reference_sha256": "91090a33d6b4d360fa856d71bec39f73ecefd88bdc4250a0f5b47f602abdda3c",
+    "match": true
+  },
+  "oos_bars.parquet": {
+    "primary_sha256": "71a5714f20ac75b86480ca625e1a4f6f1b48d0f7e978bbd08fd84bb861c37662",
+    "reference_sha256": "71a5714f20ac75b86480ca625e1a4f6f1b48d0f7e978bbd08fd84bb861c37662",
+    "match": true
+  },
+  "oos_headlines.parquet": {
+    "primary_sha256": "4f99213116881d6cf15b774aa70456704cab47fdccfaf405e17aac44b992afa1",
+    "reference_sha256": "4f99213116881d6cf15b774aa70456704cab47fdccfaf405e17aac44b992afa1",
+    "match": true
+  }
+}

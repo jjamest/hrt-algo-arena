@@ -1,0 +1,434 @@
+[
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.05,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.2,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.05,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.2,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.05,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.2,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.05,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.1,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.2,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.05,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.2,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.05,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.2,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.05,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.2,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.05,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.1,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 10.0,
+    "sizing": "gk",
+    "K": 0.2,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "rs",
+    "K": 0.05,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "rs",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "rs",
+    "K": 0.2,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "rs",
+    "K": 0.05,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "rs",
+    "K": 0.1,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "rs",
+    "K": 0.2,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.05,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.2,
+    "signal_scale": "close"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.05,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.2,
+    "signal_scale": "sizing"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 100.0,
+    "sizing": "blend",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 1000.0,
+    "sizing": "blend",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 100.0,
+    "sizing": "gk",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 1000.0,
+    "sizing": "gk",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 100.0,
+    "sizing": "blend",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 1000.0,
+    "sizing": "blend",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 100.0,
+    "sizing": "gk",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "nonlinear",
+    "alpha": 1000.0,
+    "sizing": "gk",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 100.0,
+    "sizing": "rs",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 1000.0,
+    "sizing": "rs",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 100.0,
+    "sizing": "blend",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  },
+  {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "asymmetric",
+    "alpha": 1000.0,
+    "sizing": "blend",
+    "K": 0.0,
+    "fit_mode": "second_moment"
+  }
+]

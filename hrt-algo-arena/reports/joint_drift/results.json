@@ -1,0 +1,95 @@
+{
+  "parameters_selected_on_development": {
+    "offset": 0.5,
+    "raw_intercept": true,
+    "momentum_lags": [
+      3
+    ]
+  },
+  "development_cv": [
+    {
+      "seed": 42,
+      "model": "original",
+      "sessions": 8000,
+      "sharpe": 3.4043694934951887,
+      "correlation": 0.21320895123754832,
+      "pnl_std_per_mean_absolute_position": 0.012209830512772931,
+      "max_drawdown_per_mean_absolute_position": 0.12244897337120975
+    },
+    {
+      "seed": 42,
+      "model": "joint",
+      "sessions": 8000,
+      "sharpe": 3.486769424083061,
+      "correlation": 0.2174776714944883,
+      "pnl_std_per_mean_absolute_position": 0.01205542340303921,
+      "max_drawdown_per_mean_absolute_position": 0.14731229579816585
+    },
+    {
+      "seed": 2026,
+      "model": "original",
+      "sessions": 8000,
+      "sharpe": 3.38375539520288,
+      "correlation": 0.21147583234470746,
+      "pnl_std_per_mean_absolute_position": 0.012181427712386984,
+      "max_drawdown_per_mean_absolute_position": 0.119662298959204
+    },
+    {
+      "seed": 2026,
+      "model": "joint",
+      "sessions": 8000,
+      "sharpe": 3.472151023287894,
+      "correlation": 0.21659901875811713,
+      "pnl_std_per_mean_absolute_position": 0.01204845763995345,
+      "max_drawdown_per_mean_absolute_position": 0.1334822533929021
+    }
+  ],
+  "holdout": {
+    "original": {
+      "sessions": 2000,
+      "sharpe": 3.77491339685415,
+      "correlation": 0.2388959386697669,
+      "pnl_std_per_mean_absolute_position": 0.01225360016153038,
+      "max_drawdown_per_mean_absolute_position": 0.12475952245678368
+    },
+    "joint": {
+      "sessions": 2000,
+      "sharpe": 3.9164574184393066,
+      "correlation": 0.2456081165809957,
+      "pnl_std_per_mean_absolute_position": 0.012043016567829527,
+      "max_drawdown_per_mean_absolute_position": 0.12082762079491971
+    }
+  },
+  "holdout_sharpe_difference_95pct_paired_bootstrap": [
+    0.0036279083516311166,
+    0.2925311789624081
+  ],
+  "notes": [
+    "Development OOF scores are used for model selection, not nested CV estimates.",
+    "Holdout IDs 9000--10999 were withheld from fitting and selection in this run. These sessions were used in earlier workspace research; this is not a new untouched test set.",
+    "Training effects use all bars of training sessions only. Prediction uses bars 0--49 only.",
+    "Predictions are proportional positions, not calibrated fractional-return forecasts.",
+    "Hidden out-of-sample returns are unavailable; leaderboard performance is unknown."
+  ],
+  "no_inverse_risk_sizing": {
+    "sessions": 2000,
+    "sharpe": 3.532496118589741,
+    "correlation": 0.24855812013623696,
+    "pnl_std_per_mean_absolute_position": 0.01362554245497469,
+    "max_drawdown_per_mean_absolute_position": 0.13502112634982888
+  },
+  "flat_volatility_units": {
+    "sessions": 2000,
+    "sharpe": 3.784387108087802,
+    "correlation": 0.2515998377881546,
+    "pnl_std_per_mean_absolute_position": 0.012594348724483609,
+    "max_drawdown_per_mean_absolute_position": 0.1224142795183818
+  },
+  "submission_rows": 10000,
+  "submission_sha256": "2b91750a590cd73ef9409cb8737ea757f774020d91404c8871a6269a63baaef6",
+  "source_sha256": {
+    "model.py": "360b313f3c4553c41bc9b7b7c73f7e6ae1c6bb64b2e67a69e4b82de994c8f694",
+    "improved_model.py": "01a5841928907df7436b0ca8394856022d13851353120a6bdef3f8b2d89c60b3",
+    "finalize_joint.py": "bf8e910647d34544b6a2fc48e3e1bfd52791dafd55d1a5b8f208316d8d53c061"
+  }
+}

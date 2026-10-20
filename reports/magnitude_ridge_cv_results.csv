@@ -1,0 +1,2 @@
+params,mean_test_sharpe,std_test_sharpe,mean_test_neg_mse,rank_test_sharpe
+{'ridge__alpha': 0.0001},2.9638187631194706,0.16276367423641516,-8.292852289816988e-05,1

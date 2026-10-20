@@ -1,0 +1,5 @@
+params,mean_test_sharpe,std_test_sharpe,mean_test_neg_mse,rank_test_sharpe
+"{'transformedtargetregressor__regressor__C': 0.1, 'transformedtargetregressor__regressor__epsilon': 0.15}",2.7486309279651846,0.15490746498409091,-8.369343300387627e-05,1
+"{'transformedtargetregressor__regressor__C': 0.1, 'transformedtargetregressor__regressor__epsilon': 0.05}",2.732695706828017,0.17552728881842117,-8.372188575873127e-05,2
+"{'transformedtargetregressor__regressor__C': 1.0, 'transformedtargetregressor__regressor__epsilon': 0.05}",2.444005905372153,0.16584832255346288,-8.455972513681736e-05,3
+"{'transformedtargetregressor__regressor__C': 1.0, 'transformedtargetregressor__regressor__epsilon': 0.15}",2.4124158326917473,0.14365889132599277,-8.46033039036681e-05,4

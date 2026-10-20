@@ -1,0 +1,4 @@
+params,mean_test_sharpe,std_test_sharpe,mean_test_neg_mse,rank_test_sharpe
+"{'n_estimators': 200, 'num_leaves': 7}",2.732321259601336,0.13891223829204907,-8.362791991731754e-05,1
+"{'n_estimators': 250, 'num_leaves': 15}",2.4556066934951564,0.19864206876441007,-8.468576223598117e-05,2
+"{'n_estimators': 400, 'num_leaves': 15}",2.303335306705711,0.21778006663101385,-8.537193578113068e-05,3

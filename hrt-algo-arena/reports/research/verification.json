@@ -1,0 +1,7 @@
+{
+  "validation_checkpoint_reproduces_saved_holdout": true,
+  "submission_checkpoint_reproduces_csv": true,
+  "submission_rows": 10000,
+  "finite_unique_correctly_ordered": true,
+  "submission_sha256": "b7c62ad0ac7469b1ab98503f2936f66846287cfd74885b262b3968484621190e"
+}

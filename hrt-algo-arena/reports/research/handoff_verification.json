@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-10-20T23:30:39.070859+00:00",
+  "tests": {
+    "passed": 33,
+    "command": "../.venv/bin/python -m pytest -q test_research.py tests/test_improved_model.py tests/test_joint_artifacts.py"
+  },
+  "best_model": "joint_drift",
+  "holdout_sharpe": 3.9164574184393066,
+  "baseline_holdout_sharpe": 3.77491339685415,
+  "development_training_ids_verified": [
+    1000,
+    8999
+  ],
+  "submission_rows_verified": 10000,
+  "checkpoints_reproduce_holdout_and_submissions": true,
+  "files_sha256": {
+    "predictions_joint_drift.csv": "2b91750a590cd73ef9409cb8737ea757f774020d91404c8871a6269a63baaef6",
+    "predictions_improved.csv": "b7c62ad0ac7469b1ab98503f2936f66846287cfd74885b262b3968484621190e",
+    "improved_model.py": "01a5841928907df7436b0ca8394856022d13851353120a6bdef3f8b2d89c60b3",
+    "research_model.py": "c1c5108f90b5f472d3182cf3c5159065dfc1d4525585e4ae5d9672da310eaa44",
+    "RESEARCH_HANDOFF.md": "30cdfd7ed979969fc0a2d40d21cba5b893bbc9d5822a701b29c7c8928563e37c"
+  }
+}

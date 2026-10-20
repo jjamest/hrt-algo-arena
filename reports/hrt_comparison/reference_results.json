@@ -1,0 +1,67 @@
+{
+  "hrt_final": {
+    "train": {
+      "sessions": 8000,
+      "sharpe": 3.502620121458969,
+      "correlation": 0.2193176655041066,
+      "mean_absolute_position": 217.2241397447263
+    },
+    "oof": {
+      "sessions": 8000,
+      "sharpe": 3.4043694934951887,
+      "correlation": 0.21320895123754838,
+      "mean_absolute_position": 217.219307498148
+    },
+    "mean_fold_sharpe": 3.4084672141430317,
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.77491339685415,
+      "correlation": 0.23889593866976694,
+      "mean_absolute_position": 224.31474011012102
+    },
+    "effects": 294,
+    "prediction_kind": "Risk-adjusted position score; forecast MSE is not comparable to fractional-return models.",
+    "training_data": "Only training-session IDs; their complete 100-bar paths and headlines may be used to estimate effects.",
+    "inference_data": "Only bars/headlines 0--49. Same development/holdout and development folds as the primary project.",
+    "settings": {
+      "K": 0.1,
+      "effects_kind": "template"
+    }
+  },
+  "hrt_joint": {
+    "train": {
+      "sessions": 8000,
+      "sharpe": 3.491857509427621,
+      "correlation": 0.21873387083006196,
+      "mean_absolute_position": 216.575463952553
+    },
+    "oof": {
+      "sessions": 8000,
+      "sharpe": 3.4615451083077717,
+      "correlation": 0.21682723366297194,
+      "mean_absolute_position": 216.7332667665215
+    },
+    "mean_fold_sharpe": 3.463627758803585,
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.8929019311726334,
+      "correlation": 0.24582813627181005,
+      "mean_absolute_position": 222.68333366721205
+    },
+    "effects": 50,
+    "prediction_kind": "Risk-adjusted position score; forecast MSE is not comparable to fractional-return models.",
+    "training_data": "Only training-session IDs; their complete 100-bar paths and headlines may be used to estimate effects.",
+    "inference_data": "Only bars/headlines 0--49. Same development/holdout and development folds as the primary project.",
+    "settings": {
+      "shrink": 5.0,
+      "offset": 1.0,
+      "intercept": true,
+      "K": 0.1,
+      "vol_blend": 0.5,
+      "vol_power": 2.0,
+      "pooled": true,
+      "joint": true,
+      "bar_intercept_": 0.0008998199357476788
+    }
+  }
+}

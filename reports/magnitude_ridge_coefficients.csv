@@ -1,0 +1,14 @@
+feature,coefficient_standardized,coefficient_raw
+remaining_drift__good__count,0.0015442975842263772,0.0030111465065268254
+remaining_drift__good__amount,0.0,0.0
+remaining_drift__good__percent_points,-0.0001757422163681637,-5.900888187197683e-05
+remaining_drift__good__usd_millions,-8.796812471060286e-05,-1.1936452365084887e-07
+remaining_drift__bad__count,-0.001247986704315491,-0.002916912653919257
+remaining_drift__bad__amount,0.0,0.0
+remaining_drift__bad__percent_points,0.0001343830959583569,4.4980610697931975e-05
+remaining_drift__bad__usd_millions,0.0,0.0
+remaining_drift__neutral__count,-3.686422724320333e-05,-8.137402472061912e-05
+remaining_drift__neutral__amount,0.0,0.0
+remaining_drift__neutral__percent_points,0.0,0.0
+remaining_drift__neutral__usd_millions,0.0,0.0
+realized_volatility__bars_0_49,0.0001304293097278959,0.24278348240327363

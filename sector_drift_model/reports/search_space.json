@@ -1,0 +1,74 @@
+[
+  {
+    "feature_set": "core",
+    "alpha": 1.0,
+    "risk_penalty": 0.0,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "core",
+    "alpha": 1.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "core",
+    "alpha": 10.0,
+    "risk_penalty": 0.0,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "core",
+    "alpha": 10.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "core",
+    "alpha": 100.0,
+    "risk_penalty": 0.0,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "core",
+    "alpha": 100.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "price",
+    "alpha": 1.0,
+    "risk_penalty": 0.0,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "price",
+    "alpha": 1.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "price",
+    "alpha": 10.0,
+    "risk_penalty": 0.0,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "price",
+    "alpha": 10.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "price",
+    "alpha": 100.0,
+    "risk_penalty": 0.0,
+    "effect_shrinkage": 5.0
+  },
+  {
+    "feature_set": "price",
+    "alpha": 100.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  }
+]

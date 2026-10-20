@@ -1,0 +1,7 @@
+{
+  "offset": 0.5,
+  "raw_intercept": true,
+  "momentum_lags": [
+    3
+  ]
+}

@@ -1,0 +1,24 @@
+hrt_final: fitting fold 1/5 on 6400 sessions.
+hrt_final: fold 1 validation Sharpe 3.188.
+hrt_final: fitting fold 2/5 on 6400 sessions.
+hrt_final: fold 2 validation Sharpe 3.844.
+hrt_final: fitting fold 3/5 on 6400 sessions.
+hrt_final: fold 3 validation Sharpe 2.908.
+hrt_final: fitting fold 4/5 on 6400 sessions.
+hrt_final: fold 4 validation Sharpe 3.487.
+hrt_final: fitting fold 5/5 on 6400 sessions.
+hrt_final: fold 5 validation Sharpe 3.615.
+hrt_final: fitting the development-only checkpoint for train/holdout comparison.
+hrt_final: train=3.503; OOF=3.404; holdout=3.775.
+hrt_joint: fitting fold 1/5 on 6400 sessions.
+hrt_joint: fold 1 validation Sharpe 3.311.
+hrt_joint: fitting fold 2/5 on 6400 sessions.
+hrt_joint: fold 2 validation Sharpe 3.807.
+hrt_joint: fitting fold 3/5 on 6400 sessions.
+hrt_joint: fold 3 validation Sharpe 3.086.
+hrt_joint: fitting fold 4/5 on 6400 sessions.
+hrt_joint: fold 4 validation Sharpe 3.459.
+hrt_joint: fitting fold 5/5 on 6400 sessions.
+hrt_joint: fold 5 validation Sharpe 3.655.
+hrt_joint: fitting the development-only checkpoint for train/holdout comparison.
+hrt_joint: train=3.492; OOF=3.462; holdout=3.893.

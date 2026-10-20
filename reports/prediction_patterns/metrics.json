@@ -1,0 +1,91 @@
+{
+  "selected_name": "sector_core_alpha1_risk0.1",
+  "selected_specification": {
+    "kind": "sector",
+    "feature_set": "core",
+    "alpha": 1.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  "candidate_count": 20,
+  "development_sessions": 8000,
+  "holdout_sessions": 2000,
+  "selected_mean_fold_cv_sharpe": 3.447858711515882,
+  "baseline_mean_fold_cv_sharpe": 2.9641260436842853,
+  "baseline_holdout": {
+    "sessions": 2000,
+    "sharpe": 3.319758615406744,
+    "correlation": 0.2269623607987063,
+    "total_pnl": 5.83362931696159,
+    "mean_absolute_position": 1.008582875712175,
+    "return_mse": 8.279420737137652e-05,
+    "return_correlation": 0.2269623607987063,
+    "directional_accuracy": 0.5705
+  },
+  "selected_holdout": {
+    "sessions": 2000,
+    "sharpe": 3.896318184571876,
+    "correlation": 0.24584842642955732,
+    "total_pnl": 6.2016007825680095,
+    "mean_absolute_position": 1.0338837150811055,
+    "return_mse": 8.159166802643853e-05,
+    "return_correlation": 0.2545875358443932,
+    "directional_accuracy": 0.5785
+  },
+  "bootstrap": {
+    "repeats": 3000,
+    "seed": 20261020,
+    "baseline_sharpe_95_percent": [
+      2.6955193091284255,
+      3.938028139231546
+    ],
+    "selected_sharpe_95_percent": [
+      3.296459940560757,
+      4.520512259809836
+    ],
+    "paired_sharpe_difference_95_percent": [
+      0.19763304671405615,
+      0.9804829577117962
+    ],
+    "limitation": "Session bootstrap conditional on fitted models; excludes fitting, search, and repeated-holdout-use uncertainty."
+  },
+  "validation_training_ids": [
+    1000,
+    8999
+  ],
+  "holdout_ids": [
+    9000,
+    10999
+  ],
+  "final_training_sessions": 10000,
+  "submission_sessions": 10000,
+  "submission_units": "Relative position; one fixed training-derived normalization gives mean absolute fitted training position 1. Return estimates are exported separately in fractional-return units.",
+  "cv_note": "20 predeclared candidates, five saved shuffled folds. All learned effects, regressions, scalers, and position scales fitted within training folds. Selected CV results are not nested CV or unbiased final estimates.",
+  "holdout_note": "Existing 2,000-session holdout has already been examined in previous repo experiments. It is excluded from fitting/selection here but is not a new untouched test set. Hidden OOS returns are unavailable.",
+  "features_note": "Only bars 0..49 and headlines through bar 49. No session IDs, original submission predictions, future news/prices, or OOS labels are training inputs. Sector model reuses sector_drift_model. Event responses are fitted from training-session visible prices only.",
+  "original_submission_sha256": "1f9bee2f793193f34274e92ba6e136d5cba83333b5c1c920f200d58122172dbe",
+  "data_sha256": {
+    "ins_bars.parquet": "32dc426a6078c77d60fcf4b403677c3ba4030247e4573784f7345e80f8e25960",
+    "ins_headlines.parquet": "36a86dd2c82c8d252f3020e5f7a2bd248c6112200f5ceb26f872232ae560a4c0",
+    "ins_returns.parquet": "91090a33d6b4d360fa856d71bec39f73ecefd88bdc4250a0f5b47f602abdda3c",
+    "oos_bars.parquet": "71a5714f20ac75b86480ca625e1a4f6f1b48d0f7e978bbd08fd84bb861c37662",
+    "oos_headlines.parquet": "4f99213116881d6cf15b774aa70456704cab47fdccfaf405e17aac44b992afa1"
+  },
+  "source_sha256": {
+    "train_prediction_patterns.py": "d73069be3c6fcd004a65722dc0a6c8f8c9d501c50b2369e5fce5492196940d3e",
+    "prediction_pattern_model.py": "209639d71e191a989204499e39a21be915ea15804ee386ec0af2c919dc72d4a2",
+    "sector_drift_model/model.py": "8c93c515b391c49189f0f11530476ab07c344b9782eb11a3de5f2bed9fc1dc48",
+    "sector_drift_model/features.py": "b75d772e9b5b448263be7554db5a7766587b82257db2366d2c6aaaa8d4fc0bc7",
+    "sector_drift_model/data.py": "b8adf943302cc2eaeddfaf239dda00811c2954683990163be5555463dd9b4e8e",
+    "sentiment_model.py": "96e0d054f10d19b8ce42892d4b1a7b0eda66714324527490b20e7e3571bcdb04",
+    "news_model.py": "d5244a6c6d82e688e795ddc91b7bd088f947488b093f61332419d72413d53572",
+    "company_features.py": "deec6f67b0edee1f68ebb98527fff2a6f83c8281b7001d0ed0b95e3d80cc2e59"
+  },
+  "versions": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.0"
+  },
+  "cv_guidance": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage"
+}
