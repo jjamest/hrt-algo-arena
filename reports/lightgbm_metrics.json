@@ -1,0 +1,43 @@
+{
+  "feature_count": 13,
+  "features": [
+    "remaining_drift__good__count",
+    "remaining_drift__good__amount",
+    "remaining_drift__good__percent_points",
+    "remaining_drift__good__usd_millions",
+    "remaining_drift__bad__count",
+    "remaining_drift__bad__amount",
+    "remaining_drift__bad__percent_points",
+    "remaining_drift__bad__usd_millions",
+    "remaining_drift__neutral__count",
+    "remaining_drift__neutral__amount",
+    "remaining_drift__neutral__percent_points",
+    "remaining_drift__neutral__usd_millions",
+    "realized_volatility__bars_0_49"
+  ],
+  "selected_params": {
+    "n_estimators": 200,
+    "num_leaves": 7
+  },
+  "cv_selection_sharpe": 2.732321259601336,
+  "development_selected_parameter_oof": {
+    "sessions": 8000,
+    "sharpe": 2.725512558807465,
+    "correlation": 0.18623972291527477,
+    "mse": 8.362791991731754e-05,
+    "total_pnl": 0.028721573086659326,
+    "mean_absolute_position": 0.0014702203396216394
+  },
+  "holdout": {
+    "sessions": 2000,
+    "sharpe": 2.79381526912082,
+    "correlation": 0.1961193252331838,
+    "mse": 8.390741865054061e-05,
+    "total_pnl": 0.007334559384805315,
+    "mean_absolute_position": 0.0014402837120556936
+  },
+  "submission_sessions": 10000,
+  "lightgbm_version": "4.7.0",
+  "submission_scale": 10000.0,
+  "submission_units": "basis_points"
+}

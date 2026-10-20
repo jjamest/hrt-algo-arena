@@ -1,0 +1,52 @@
+{
+  "training_sessions": 8000,
+  "holdout_sessions": 2000,
+  "original_default_parameters": {
+    "K": 0.1,
+    "effects": "template"
+  },
+  "comparison": {
+    "reference": "hrt-algo-arena/model.py:FinalModel",
+    "reference_holdout_sharpe": 3.774913396854148,
+    "new_model_holdout_sharpe": 3.896318184880288,
+    "difference": 0.12140478802613996,
+    "relative_difference_pct": 3.216094656034052,
+    "difference_paired_bootstrap_95pct": [
+      -0.007136290310499348,
+      0.24771751797160566
+    ],
+    "position_correlation": 0.9800146717302616
+  },
+  "source_sha256": {
+    "model.py": "360b313f3c4553c41bc9b7b7c73f7e6ae1c6bb64b2e67a69e4b82de994c8f694",
+    "sessions.py": "c536970137868707402f0969b32ddd83e90ac929f065990f45a6a983c8f1c22f"
+  },
+  "bootstrap": {
+    "resamples": 5000,
+    "seed": 20261020,
+    "method": "IID paired session bootstrap, not adjusted for selection or previous holdout use"
+  },
+  "limitations": [
+    "Existing holdout was used in earlier experiments; not a fresh lockbox.",
+    "Before costs; synthetic sessions use the challenge Sharpe convention.",
+    "Does not establish hidden OOS performance."
+  ],
+  "development_oof": {
+    "original_hrt": 3.4043694934951887,
+    "new_model": 3.446492207513384,
+    "reference_source": "reports/joint_drift/cv/original_seed42.csv",
+    "caveat": "New model selected using these folds; scores are not nested CV."
+  },
+  "saved_pooled_hrt_variant": {
+    "reference": "hrt-algo-arena/research_model.py pooled variant",
+    "reference_holdout_sharpe": 3.8710701059003005,
+    "new_model_holdout_sharpe": 3.896318184880288,
+    "difference": 0.025248078979987376,
+    "relative_difference_pct": 0.6522247928681058,
+    "difference_paired_bootstrap_95pct": [
+      -0.06699459991443797,
+      0.11535850214266113
+    ],
+    "position_correlation": 0.9909794713371889
+  }
+}

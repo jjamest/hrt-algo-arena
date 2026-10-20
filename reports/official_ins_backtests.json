@@ -1,0 +1,68 @@
+{
+  "sentiment_ridge":{
+    "name":"sentiment_ridge_development_checkpoint (in-sample)",
+    "sharpe":3.0456365069,
+    "total_pnl":373.6879834115,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2098579642,
+    "mean_return_positive":0.00172183,
+    "mean_return_negative":-0.0011783384,
+    "mean_daily_portfolio_size":13.9306944793,
+    "annual_return":0.0026824792
+  },
+  "magnitude_ridge":{
+    "name":"magnitude_ridge_development_checkpoint (in-sample)",
+    "sharpe":3.0520549084,
+    "total_pnl":380.2695745974,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2106403682,
+    "mean_return_positive":0.0017565067,
+    "mean_return_negative":-0.0011926315,
+    "mean_daily_portfolio_size":14.0276788959,
+    "annual_return":0.0027108517
+  },
+  "lightgbm":{
+    "name":"lightgbm_development_checkpoint (in-sample)",
+    "sharpe":3.5890491586,
+    "total_pnl":489.5153071383,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2581493149,
+    "mean_return_positive":0.0019935421,
+    "mean_return_negative":-0.0015625444,
+    "mean_daily_portfolio_size":14.4634544735,
+    "annual_return":0.0033844979
+  },
+  "sentiment_svr":{
+    "name":"sentiment_svr_development_checkpoint (in-sample)",
+    "sharpe":3.1840836698,
+    "total_pnl":390.0516000189,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2239447729,
+    "mean_return_positive":0.0017933895,
+    "mean_return_negative":-0.0012896249,
+    "mean_daily_portfolio_size":13.7498446577,
+    "annual_return":0.002836771
+  },
+  "magnitude_svr":{
+    "name":"magnitude_svr_development_checkpoint (in-sample)",
+    "sharpe":3.2811652453,
+    "total_pnl":369.5837697562,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2265755285,
+    "mean_return_positive":0.0019397322,
+    "mean_return_negative":-0.001237032,
+    "mean_daily_portfolio_size":13.1751282527,
+    "annual_return":0.0028051626
+  },
+  "sentiment_linear":{
+    "name":"sentiment_linear_development_checkpoint (in-sample)",
+    "sharpe":3.0456365069,
+    "total_pnl":373.6879881135,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2098579642,
+    "mean_return_positive":0.00172183,
+    "mean_return_negative":-0.0011783384,
+    "mean_daily_portfolio_size":13.9306946553,
+    "annual_return":0.0026824792
+  }
+}

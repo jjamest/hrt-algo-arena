@@ -1,0 +1,47 @@
+{
+  "baseline_holdout_sharpe": 3.77491339685415,
+  "improved_holdout_sharpe": 3.8710701059003028,
+  "sharpe_difference": 0.09615670904615259,
+  "relative_improvement_pct": 2.547256027814715,
+  "development_sessions": 8000,
+  "holdout_sessions": 2000,
+  "selected_config": {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  "selected_config_sha256": "6e9e656d5463f88edb4a6afa29897e42b1673964b5b1048869140039c29cfb40",
+  "bootstrap": {
+    "resamples": 5000,
+    "seed": 20261020,
+    "method": "IID paired session bootstrap; not adjusted for prior model selection",
+    "baseline_sharpe_95pct": [
+      3.1638642338491545,
+      4.368879575801661
+    ],
+    "improved_sharpe_95pct": [
+      3.2612062289859582,
+      4.473759598219741
+    ],
+    "sharpe_difference_95pct": [
+      -0.003539492305012381,
+      0.1979961794176276
+    ]
+  },
+  "limitations": [
+    "The same holdout has been reported in earlier experiments; it is not a newly untouched test set.",
+    "Development CV was used for selection and is not a nested unbiased estimate.",
+    "Bootstrap intervals do not adjust for multiple trials or earlier use of this dataset.",
+    "Hidden OOS labels are unavailable; no leaderboard Sharpe is established."
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.0"
+  }
+}

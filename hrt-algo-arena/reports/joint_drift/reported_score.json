@@ -1,0 +1,7 @@
+{
+  "score": 3.672,
+  "label": "holdout",
+  "provenance": "Reported by user after receiving predictions_joint_drift.csv; scorer inputs were not supplied.",
+  "submission_sha256": "2b91750a590cd73ef9409cb8737ea757f774020d91404c8871a6269a63baaef6",
+  "note": "Used only as an externally reported reference score; no individual evaluation labels were supplied or used for candidate fitting."
+}

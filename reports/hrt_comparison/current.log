@@ -1,0 +1,21 @@
+sentiment_ridge: train=2.977; OOF=2.953; holdout=3.320.
+magnitude_ridge: train=3.011; OOF=2.952; holdout=3.217.
+lightgbm: train=3.781; OOF=2.726; holdout=2.794.
+sentiment_svr: train=3.213; OOF=2.760; holdout=3.069.
+magnitude_svr: train=3.352; OOF=2.664; holdout=3.005.
+sentiment_linear: train=2.977; OOF=2.953; holdout=3.320.
+Development-only capacity check: 13_features_7_leaves_25_trees.
+Development-only capacity check: 13_features_7_leaves_50_trees.
+Development-only capacity check: 13_features_7_leaves_100_trees.
+Development-only capacity check: 13_features_7_leaves_200_trees.
+Development-only capacity check: 13_features_7_leaves_400_trees.
+Development-only capacity check: 4_features_same_200_trees.
+Development-only capacity check: 13_features_shallow_regularized.
+                  configuration  feature_count  trees  leaves  mean_train_sharpe  mean_validation_sharpe  pooled_oof_sharpe  mean_train_mse  mean_validation_mse
+  13_features_7_leaves_25_trees             13     25       7           3.253767                2.784225           2.783168        0.000083             0.000084
+  13_features_7_leaves_50_trees             13     50       7           3.372532                2.784009           2.782650        0.000082             0.000083
+ 13_features_7_leaves_100_trees             13    100       7           3.582413                2.780748           2.777290        0.000081             0.000083
+ 13_features_7_leaves_200_trees             13    200       7           3.876450                2.732321           2.725513        0.000080             0.000084
+ 13_features_7_leaves_400_trees             13    400       7           4.229720                2.617691           2.604424        0.000078             0.000084
+      4_features_same_200_trees              4    200       7           3.771357                2.720966           2.715004        0.000080             0.000084
+13_features_shallow_regularized             13    100       3           3.252212                2.925670           2.924323        0.000082             0.000083

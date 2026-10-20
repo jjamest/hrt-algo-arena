@@ -1,0 +1,213 @@
+{
+  "evaluation": {
+    "development_sessions": 8000,
+    "holdout_sessions": 2000,
+    "folds": 5,
+    "seed": 42,
+    "selection_metric": "mean development CV Sharpe",
+    "decision_bar": 49,
+    "target_bar": 59,
+    "timing": "Each headline contributes its remaining 10-bar drift; bar 40 has weight 0.05, bar 49 weight 0.95. Earlier news has zero weight.",
+    "holdout_note": "Holdout predictions use development-fitted models saved under artifacts/validation. Submission models are refitted on all 10,000 labelled sessions.",
+    "oof_note": "OOF predictions use hyperparameters selected on the same folds, not nested CV. Use the separate holdout for an independent performance estimate.",
+    "scope": "Sentiment ridge and SVR on the same 4 features (three sentiment counts plus pre-decision volatility); magnitude ridge and SVR plus LightGBM on the same 12 features. Company experiments remain separate.",
+    "sentiment_volatility": "Sample standard deviation (ddof=1) of 49 simple close-to-close returns from bars 0--49; per-bar fractional-return units, without annualization. No future prices or target returns enter this feature.",
+    "hidden_oos_note": "Hidden submission returns are unavailable; holdout Sharpe does not establish leaderboard performance.",
+    "submission_scale": 10000.0,
+    "common_fixed_ridge_alpha": 0.0001,
+    "svr": "RBF kernel. Feature and target scalers are fitted separately within each CV training fold; predictions are inverse-transformed to fractional returns.",
+    "submission_units": "Basis points / proportional position units. Models and backtests retain fractional-return units; positive scaling preserves challenge Sharpe."
+  },
+  "sentiment_ridge": {
+    "feature_count": 4,
+    "features": [
+      "remaining_drift__good",
+      "remaining_drift__bad",
+      "remaining_drift__neutral",
+      "realized_volatility__bars_0_49"
+    ],
+    "selected_params": {
+      "ridge__alpha": 0.0001
+    },
+    "cv_selection_sharpe": 2.96412589067481,
+    "development_selected_parameter_oof": {
+      "sessions": 8000,
+      "sharpe": 2.9532446591552746,
+      "correlation": 0.20358485580124777,
+      "mse": 8.292788318673146e-05,
+      "total_pnl": 0.02898762493953751,
+      "mean_absolute_position": 0.0013915359283864775
+    },
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.3197584444951236,
+      "correlation": 0.2269623607987063,
+      "mse": 8.279420737137652e-05,
+      "total_pnl": 0.008112724670509509,
+      "mean_absolute_position": 0.0014026182901702296
+    },
+    "submission_sessions": 10000,
+    "lightgbm_version": null,
+    "submission_scale": 10000.0,
+    "submission_units": "basis_points"
+  },
+  "magnitude_ridge": {
+    "feature_count": 12,
+    "features": [
+      "remaining_drift__good__count",
+      "remaining_drift__good__amount",
+      "remaining_drift__good__percent_points",
+      "remaining_drift__good__usd_millions",
+      "remaining_drift__bad__count",
+      "remaining_drift__bad__amount",
+      "remaining_drift__bad__percent_points",
+      "remaining_drift__bad__usd_millions",
+      "remaining_drift__neutral__count",
+      "remaining_drift__neutral__amount",
+      "remaining_drift__neutral__percent_points",
+      "remaining_drift__neutral__usd_millions"
+    ],
+    "selected_params": {
+      "ridge__alpha": 0.0001
+    },
+    "cv_selection_sharpe": 2.959596521026298,
+    "development_selected_parameter_oof": {
+      "sessions": 8000,
+      "sharpe": 2.9474385560262277,
+      "correlation": 0.20364037537798818,
+      "mse": 8.292742701054639e-05,
+      "total_pnl": 0.029365333767127334,
+      "mean_absolute_position": 0.0013996563965880265
+    },
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.2066582572560076,
+      "correlation": 0.21959360686354976,
+      "mse": 8.304672885705805e-05,
+      "total_pnl": 0.007974183487219627,
+      "mean_absolute_position": 0.0014126063402278013
+    },
+    "submission_sessions": 10000,
+    "lightgbm_version": null,
+    "submission_scale": 10000.0,
+    "submission_units": "basis_points"
+  },
+  "lightgbm": {
+    "feature_count": 12,
+    "features": [
+      "remaining_drift__good__count",
+      "remaining_drift__good__amount",
+      "remaining_drift__good__percent_points",
+      "remaining_drift__good__usd_millions",
+      "remaining_drift__bad__count",
+      "remaining_drift__bad__amount",
+      "remaining_drift__bad__percent_points",
+      "remaining_drift__bad__usd_millions",
+      "remaining_drift__neutral__count",
+      "remaining_drift__neutral__amount",
+      "remaining_drift__neutral__percent_points",
+      "remaining_drift__neutral__usd_millions"
+    ],
+    "selected_params": {
+      "n_estimators": 200,
+      "num_leaves": 7
+    },
+    "cv_selection_sharpe": 2.8120142549021834,
+    "development_selected_parameter_oof": {
+      "sessions": 8000,
+      "sharpe": 2.8078888583821584,
+      "correlation": 0.1865491896238989,
+      "mse": 8.359531755501051e-05,
+      "total_pnl": 0.028322779697540545,
+      "mean_absolute_position": 0.0014321763635482346
+    },
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.0316649643194546,
+      "correlation": 0.20934767515767802,
+      "mse": 8.341347613974903e-05,
+      "total_pnl": 0.00786740897255134,
+      "mean_absolute_position": 0.001430402758555327
+    },
+    "submission_sessions": 10000,
+    "lightgbm_version": "4.7.0",
+    "submission_scale": 10000.0,
+    "submission_units": "basis_points"
+  },
+  "sentiment_svr": {
+    "feature_count": 4,
+    "features": [
+      "remaining_drift__good",
+      "remaining_drift__bad",
+      "remaining_drift__neutral",
+      "realized_volatility__bars_0_49"
+    ],
+    "selected_params": {
+      "transformedtargetregressor__regressor__C": 0.1,
+      "transformedtargetregressor__regressor__epsilon": 0.15
+    },
+    "cv_selection_sharpe": 2.770421168104229,
+    "development_selected_parameter_oof": {
+      "sessions": 8000,
+      "sharpe": 2.7598695939008957,
+      "correlation": 0.1894487980704771,
+      "mse": 8.342388018876887e-05,
+      "total_pnl": 0.026437246492691743,
+      "mean_absolute_position": 0.0013886504924680821
+    },
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.0685233291899796,
+      "correlation": 0.21668299204959443,
+      "mse": 8.316796409618503e-05,
+      "total_pnl": 0.007469614883181487,
+      "mean_absolute_position": 0.0013559190958683143
+    },
+    "submission_sessions": 10000,
+    "lightgbm_version": null,
+    "submission_scale": 10000.0,
+    "submission_units": "basis_points"
+  },
+  "magnitude_svr": {
+    "feature_count": 12,
+    "features": [
+      "remaining_drift__good__count",
+      "remaining_drift__good__amount",
+      "remaining_drift__good__percent_points",
+      "remaining_drift__good__usd_millions",
+      "remaining_drift__bad__count",
+      "remaining_drift__bad__amount",
+      "remaining_drift__bad__percent_points",
+      "remaining_drift__bad__usd_millions",
+      "remaining_drift__neutral__count",
+      "remaining_drift__neutral__amount",
+      "remaining_drift__neutral__percent_points",
+      "remaining_drift__neutral__usd_millions"
+    ],
+    "selected_params": {
+      "transformedtargetregressor__regressor__C": 0.1,
+      "transformedtargetregressor__regressor__epsilon": 0.15
+    },
+    "cv_selection_sharpe": 2.7486309279651846,
+    "development_selected_parameter_oof": {
+      "sessions": 8000,
+      "sharpe": 2.737829660618104,
+      "correlation": 0.18079315506178237,
+      "mse": 8.369343300387627e-05,
+      "total_pnl": 0.022310466735679345,
+      "mean_absolute_position": 0.0012564423242327279
+    },
+    "holdout": {
+      "sessions": 2000,
+      "sharpe": 3.2747973858089856,
+      "correlation": 0.22748742112469594,
+      "mse": 8.291105472983814e-05,
+      "total_pnl": 0.007138872993069675,
+      "mean_absolute_position": 0.0012646275927930758
+    },
+    "submission_sessions": 10000,
+    "lightgbm_version": null,
+    "submission_scale": 10000.0,
+    "submission_units": "basis_points"
+  }
+}

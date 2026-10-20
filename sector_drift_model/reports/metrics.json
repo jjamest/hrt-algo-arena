@@ -1,0 +1,45 @@
+{
+  "selected_config": {
+    "feature_set": "core",
+    "alpha": 1.0,
+    "risk_penalty": 0.1,
+    "effect_shrinkage": 5.0
+  },
+  "development_selected_parameter_oof": {
+    "sessions": 8000,
+    "sharpe": 3.446492207513384,
+    "position_return_correlation": 0.2162585763851742,
+    "active_fraction": 1.0,
+    "directional_accuracy": 0.569875,
+    "gross_return_bps_per_unit_exposure": 26.586952812522746,
+    "forecast_mse": 8.196118912112621e-05,
+    "forecast_correlation": 0.22958216570788986
+  },
+  "holdout": {
+    "sessions": 2000,
+    "sharpe": 3.89631818488029,
+    "position_return_correlation": 0.24584842642955734,
+    "active_fraction": 1.0,
+    "directional_accuracy": 0.5785,
+    "gross_return_bps_per_unit_exposure": 29.991771280010486,
+    "forecast_mse": 8.159166802643853e-05,
+    "forecast_correlation": 0.2545875358443932
+  },
+  "uncertainty": {
+    "bootstrap_sharpe_95pct": [
+      3.2583354046857127,
+      4.502748733567172
+    ],
+    "shuffled_target_sharpe_95pct": [
+      -0.71124794102986,
+      0.7052290044532832
+    ],
+    "bootstrap_replicates": 2000,
+    "seed": 42,
+    "assumption": "Synthetic sessions treated as independent; excludes model-selection uncertainty"
+  },
+  "position_units": "Relative positions, not fractional-return forecasts or basis points",
+  "sharpe_convention": "sqrt(252) * mean(session PnL) / sample_std(session PnL), challenge convention",
+  "selection_caveat": "OOF selected on these same folds; holdout used previously by other workspace experiments",
+  "cost_assumption": "Illustrative round-trip bps per unit absolute position; excludes impact and financing"
+}

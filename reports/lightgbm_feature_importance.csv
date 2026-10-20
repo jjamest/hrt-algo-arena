@@ -1,0 +1,14 @@
+feature,gain
+remaining_drift__good__count,0.3059960832033539
+remaining_drift__bad__count,0.25369351770495996
+realized_volatility__bars_0_49,0.09776727970529464
+remaining_drift__good__usd_millions,0.02737600808541174
+remaining_drift__neutral__count,0.026997920558642363
+remaining_drift__bad__percent_points,0.024781041422102135
+remaining_drift__good__percent_points,0.018739312388788676
+remaining_drift__good__amount,0.0
+remaining_drift__bad__amount,0.0
+remaining_drift__bad__usd_millions,0.0
+remaining_drift__neutral__amount,0.0
+remaining_drift__neutral__percent_points,0.0
+remaining_drift__neutral__usd_millions,0.0

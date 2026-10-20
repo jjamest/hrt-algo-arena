@@ -1,0 +1,30 @@
+{
+  "selected_config": {
+    "effects": "pooled",
+    "offset": 0.5,
+    "feature_set": "original3",
+    "alpha": 10.0,
+    "sizing": "blend",
+    "K": 0.1,
+    "signal_scale": "close"
+  },
+  "candidate": 1,
+  "selection_rule": "Prefer the original risk sizing and three-feature structure when within 0.001 average OOF Sharpe of the best; no holdout outcomes used.",
+  "development_sessions": 8000,
+  "holdout_session_range": [
+    9000,
+    10999
+  ],
+  "selected_cv_sharpe": {
+    "seed42": 3.447615936678445,
+    "seed137": 3.4420908981824496
+  },
+  "search_configs_stage1": 240,
+  "sizing_configs": 48,
+  "frozen_at_utc": "2026-10-20T23:27:48.330349+00:00",
+  "data_sha256": {
+    "ins_bars.parquet": "32dc426a6078c77d60fcf4b403677c3ba4030247e4573784f7345e80f8e25960",
+    "ins_headlines.parquet": "36a86dd2c82c8d252f3020e5f7a2bd248c6112200f5ceb26f872232ae560a4c0",
+    "ins_returns.parquet": "91090a33d6b4d360fa856d71bec39f73ecefd88bdc4250a0f5b47f602abdda3c"
+  }
+}

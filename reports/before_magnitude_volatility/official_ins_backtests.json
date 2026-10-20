@@ -1,0 +1,57 @@
+{
+  "sentiment_ridge":{
+    "name":"sentiment_ridge_development_checkpoint (in-sample)",
+    "sharpe":3.0364040064,
+    "total_pnl":372.0435973536,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2093882691,
+    "mean_return_positive":0.0017267392,
+    "mean_return_negative":-0.0011851313,
+    "mean_daily_portfolio_size":13.9146310129,
+    "annual_return":0.0026737583
+  },
+  "magnitude_ridge":{
+    "name":"magnitude_ridge_development_checkpoint (in-sample)",
+    "sharpe":3.0431561193,
+    "total_pnl":378.640874822,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2101741634,
+    "mean_return_positive":0.0017359234,
+    "mean_return_negative":-0.0011796349,
+    "mean_daily_portfolio_size":14.0116375948,
+    "annual_return":0.0027023313
+  },
+  "lightgbm":{
+    "name":"lightgbm_development_checkpoint (in-sample)",
+    "sharpe":3.4936423133,
+    "total_pnl":456.9305095949,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2431242866,
+    "mean_return_positive":0.0022469268,
+    "mean_return_negative":-0.001285977,
+    "mean_daily_portfolio_size":14.2295788204,
+    "annual_return":0.0032111317
+  },
+  "sentiment_svr":{
+    "name":"sentiment_svr_development_checkpoint (in-sample)",
+    "sharpe":3.18390808,
+    "total_pnl":352.3245061048,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.2166443516,
+    "mean_return_positive":0.0019614545,
+    "mean_return_negative":-0.001175367,
+    "mean_daily_portfolio_size":13.5434598752,
+    "annual_return":0.0026014365
+  },
+  "magnitude_svr":{
+    "name":"magnitude_svr_development_checkpoint (in-sample)",
+    "sharpe":3.2880799216,
+    "total_pnl":347.4009601044,
+    "frac_nonzero_predictions":1.0,
+    "correlation":0.222708837,
+    "mean_return_positive":0.0020664657,
+    "mean_return_negative":-0.0011857624,
+    "mean_daily_portfolio_size":12.6104705472,
+    "annual_return":0.0027548612
+  }
+}

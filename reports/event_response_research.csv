@@ -1,0 +1,51 @@
+event_type,development_headlines,sentiment,per_bar_effect_bp,standard_error_bp,example,empirical_direction_at_half_bp
+achieves key regulatory,156,good,4.6018809833197505,0.7389814049094044,Krevum Pharmaceuticals achieves key regulatory milestone ahead of schedule,good
+addresses investor concerns,980,neutral,-0.987559187145553,0.2935967097550605,Zelval Energy Chief Strategy Officer addresses investor concerns in open letter,bad
+announces <number> share,1854,good,2.60062622622631,0.2136350565427842,Frelex Outlets announces $7.9B share buyback program,good
+announces breakthrough in,1890,good,3.6510109557423296,0.2130963795584695,Holtum Asset Group announces breakthrough in data analytics,good
+announces major organizational,190,neutral,0.0923898684715996,0.6604885166284769,Frelis Genomics announces major organizational restructuring,neutral
+"announces restructuring plan,",202,bad,-2.432311433903676,0.653813275964512,"Nerven Grid announces restructuring plan, cites challenging market conditions",bad
+announces significant capital,1512,neutral,0.4958971140261178,0.2358192637514779,Orevov Solutions announces significant capital expenditure plan for Southeast Asia,neutral
+beats analyst expectations,189,good,3.217692765835104,0.6666103007250361,Crevol Retail Group beats analyst expectations with strong earnings growth,good
+begins scheduled maintenance,1769,neutral,0.1084576762617414,0.2200977645391091,Crevol Retail Group begins scheduled maintenance of process automation systems,neutral
+board meeting to,168,neutral,-0.6008647180746722,0.7107751892637898,Crevex Labs board meeting to discuss major strategic initiative,bad
+completes planned facility,1504,neutral,-0.1505962369010204,0.2414210297027789,Yorval Partners completes planned facility upgrade in North America,neutral
+completes strategic acquisition,1860,good,2.7914812392246473,0.214041994787727,Zelval Energy completes strategic acquisition to strengthen process automation,good
+confirms participation in,1137,neutral,-0.168772523954071,0.2745512231651418,Varvov Retail Group confirms participation in Global Innovation Summit,neutral
+delays product launch,1897,bad,-3.0036506369269715,0.2130548109051463,Crevol Retail Group delays product launch in enterprise software segment,bad
+enters joint venture,1250,neutral,-0.1857825789416365,0.2600398878451186,Orevar Marketplace enters joint venture with a multinational manufacturer,neutral
+expands operations into,1464,good,2.3115029878658033,0.2424728719958021,Orevar Marketplace expands operations into Southeast Asia markets,good
+explores strategic alternatives,1857,neutral,-0.0555401615500493,0.2131675018628115,Frelex Outlets explores strategic alternatives for precision manufacturing unit,neutral
+faces class action,1757,bad,-2.9046525163803003,0.220733850847962,Zelval Energy faces class action over wireless connectivity service disruption,bad
+faces regulatory review,1902,bad,-3.195519771592806,0.2118429612355203,Kelvos Resources faces regulatory review of renewable storage practices,bad
+files for regulatory,1853,neutral,0.1773976520999829,0.2136204208537838,Ixenis Outlets files for regulatory approval of new precision manufacturing offering,neutral
+files routine patent,1832,neutral,-0.0001938082594535,0.2142119937291737,Orevar Marketplace files routine patent applications in data analytics,neutral
+in talks for,197,neutral,0.132364373322105,0.6530668658202264,"Orevar Marketplace in talks for potential merger, details undisclosed",neutral
+launches next-generation platform,1862,good,3.055133915727184,0.2131083847476553,Joval Brands launches next-generation renewable storage platform,good
+loses key contract,1491,bad,-3.261326950963971,0.2383254432956388,Yorval Partners loses key contract in Europe to competitor,bad
+lowers full-year guidance,180,bad,-3.6137108642718703,0.6950931395113339,Nolvis Devices lowers full-year guidance amid softening demand,bad
+misses quarterly revenue,1816,bad,-3.803055494722074,0.2160683615332327,Orevar Marketplace misses quarterly revenue estimates by 8%,bad
+names new head,1884,neutral,-0.2820830800640409,0.2135580020691926,Urvel Grid names new head of enterprise software division,neutral
+opens new office,1476,neutral,0.0146727721025194,0.2390275498626517,Ixenis Outlets opens new office in Latin America,neutral
+publishes annual sustainability,172,neutral,0.613776868241576,0.7013291223973743,Myrnon Therapeutics publishes annual sustainability report,good
+raises full-year guidance,178,good,2.5705506844596457,0.6908331225819427,Zrovum Biopharma raises full-year guidance citing robust demand,good
+recalls products in,1948,bad,-3.512871383580567,0.2078154282365152,Grevon Biotech recalls products in automated logistics line due to quality concerns,bad
+reports <number> decline,1805,bad,-3.4425906995282145,0.2144622721490773,Yorval Partners reports 12% decline in operating income,bad
+reports <number> increase,1822,good,2.528886857049372,0.2145361152363915,Joval Brands reports 18% increase in customer acquisition,good
+reports record quarterly,1874,good,3.095357552091824,0.2122482536960784,"Kelvik Power reports record quarterly revenue, up 8% year-over-year",good
+reports rising costs,1843,bad,-2.2480522631966093,0.2142433643328798,Ilval Financial reports rising costs pressuring margins in supply chain optimization,bad
+reports strong demand,1478,good,3.07500965612913,0.2389517044379101,"Orevar Marketplace reports strong demand in Central Europe, raises outlook",good
+reports unexpected decline,1476,bad,-2.6573803205775297,0.2406529931794407,Zrovov Advisors reports unexpected decline in Central Europe revenue,bad
+revises long-term strategy,1870,neutral,0.1122112430744976,0.2128951619994841,Volval Devices revises long-term strategy with focus on cloud infrastructure,neutral
+schedules annual shareholder,168,neutral,-0.2004424860541329,0.7194131754912543,Kelvik Power schedules annual shareholder meeting for next month,neutral
+secures <number> contract,13024,good,2.626847461872009,0.0808027582775853,Ilval Financial secures $120M contract with a top-tier research institute,good
+sees <number> drop,1895,bad,-3.0417611984367117,0.211542920945766,Joval Brands sees 12% drop in new customer orders this quarter,bad
+sees <number> margin,1939,good,2.7573800414285294,0.2090487690908006,Volval Devices sees 25% margin improvement in latest quarter,good
+sees mixed results,1879,neutral,-0.1681578323264162,0.2128755125599956,Holtum Asset Group sees mixed results in automated logistics pilot program,neutral
+signs multi-year partnership,1310,good,3.753344812664956,0.2544406452601283,Ixenis Outlets signs multi-year partnership with a national infrastructure agency,good
+steps down unexpectedly,961,bad,-2.5744780181953657,0.2989691917146996,Orevar Marketplace Chief Strategy Officer steps down unexpectedly citing personal reasons,bad
+to host investor,1831,neutral,-0.5533850939648106,0.2157922525267906,Crevol Retail Group to host investor day focused on digital payments strategy,bad
+to present at,1108,neutral,0.3710967762975541,0.2784045743455862,Zelval Energy to present at Annual Industry Forum,neutral
+warns of supply,1540,bad,-3.21075680090814,0.2323990030544008,Ilval Financial warns of supply chain disruptions affecting Central Europe operations,bad
+wins industry award,1898,good,1.68189269755352,0.2111098631409184,Plevyl Advisors wins industry award for excellence in process automation,good
+withdraws from market,1466,bad,-2.41202365623233,0.2437645542172354,Ilval Financial withdraws from Europe market citing unfavorable conditions,bad

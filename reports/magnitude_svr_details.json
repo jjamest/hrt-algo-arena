@@ -1,0 +1,7 @@
+{
+  "kernel": "rbf",
+  "C": 0.1,
+  "epsilon_in_training_target_standard_deviations": 0.15,
+  "support_vectors": 8708,
+  "training_target_std": 0.009309045651143438
+}

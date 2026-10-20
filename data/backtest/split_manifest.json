@@ -1,0 +1,17 @@
+{
+  "development_sessions": 8000,
+  "holdout_sessions": 2000,
+  "development_id_range": [
+    1000,
+    8999
+  ],
+  "holdout_id_range": [
+    9000,
+    10999
+  ],
+  "fold_seed": 42,
+  "fold_count": 5,
+  "maximum_input_bar": 49,
+  "target": "market-adjusted close_59 / close_49 - 1 (provided returns)",
+  "usage": "Tune only on development folds. The holdout is for final evaluation. Refit relationship estimation inside every training fold."
+}

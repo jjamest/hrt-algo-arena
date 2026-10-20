@@ -1,0 +1,22 @@
+Training sentiment_ridge...
+Wrote 10000 predictions to 
+/Users/mike/algoarean/predictions_sentiment_ridge.csv.
+Upload this file on the challenge page in arcade to score it out-of-sample. 
+Uploads are limited (see the challenge page), so make them count!
+READY: artifacts/sentiment_ridge.joblib, predictions_sentiment_ridge.csv; holdout Sharpe 3.309
+Training magnitude_ridge...
+Wrote 10000 predictions to 
+/Users/mike/algoarean/predictions_magnitude_ridge.csv.
+Upload this file on the challenge page in arcade to score it out-of-sample. 
+Uploads are limited (see the challenge page), so make them count!
+READY: artifacts/magnitude_ridge.joblib, predictions_magnitude_ridge.csv; holdout Sharpe 3.207
+Training lightgbm...
+Wrote 10000 predictions to /Users/mike/algoarean/predictions_lightgbm.csv.
+Upload this file on the challenge page in arcade to score it out-of-sample. 
+Uploads are limited (see the challenge page), so make them count!
+READY: artifacts/lightgbm.joblib, predictions_lightgbm.csv; holdout Sharpe 3.032
+                  alpha  cv_sharpe  holdout_sharpe  holdout_correlation  holdout_mse  feature_count
+model                                                                                              
+sentiment_ridge  0.0001   2.960194        3.308882             0.226288     0.000083              3
+magnitude_ridge  0.0001   2.959597        3.206658             0.219594     0.000083             12
+lightgbm            NaN   2.812014        3.031665             0.209348     0.000083             12

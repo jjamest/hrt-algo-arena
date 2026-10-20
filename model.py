@@ -1,27 +1,14 @@
-"""Headline-drift model.
+"""Challenge-compatible prediction entry point; defaults to sentiment + volatility ridge."""
 
-Findings from research:
-- Each headline causes a roughly linear price drift over the ~10 bars after it
-  prints, then stops. The drift depends on the headline template (company name
-  and numbers stripped), not on the $ / % magnitude.
-- Each session's stock belongs to a "main" sector: the sector with the most distinct
-  companies in its headlines (2-4 companies). Headlines about the usual 1 off-sector
-  company have ~zero effect.
-- Drift scales with the session's volatility (about 1.4x per-bar log-return std).
+from functools import lru_cache
+from pathlib import Path
 
-So a headline at bar t still has (t + RAMP - HALFWAY) / RAMP of its drift left to
-play out after bar 49. We sum relevance-weighted template effects by that fraction.
-
-FinalModel adds what else survived cross-validation:
-- The price move not explained by headlines slowly mean-reverts (level) and has
-  slight 3-bar momentum.
-- Volatility is estimated as the mean of close-to-close and Garman-Klass (high/low).
-- Sharpe-optimal sizing mu / Var, where Var grows with the signal (stronger news
-  sessions are riskier): pred = mu / (vol^2 * (1 + K * (mu / vol)^2)).
-"""
+import joblib
 
 import re
 from collections import Counter
+from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -226,3 +213,20 @@ if __name__ == "__main__":
             pred = make_predictor(e, vol_power=v["vol_power"], use_sectors=v["use_sectors"])
             out.append(held_out_sharpe(pred, df.loc[np.sort(test)]))
         print(f"{name:26} held-out Sharpe: {out[0]:.2f} / {out[1]:.2f}   mean {np.mean(out):.2f}")
+
+MODEL_NAMES = ("sentiment_ridge", "magnitude_ridge", "lightgbm", "sentiment_svr", "magnitude_svr", "sentiment_linear")
+
+
+@lru_cache(maxsize=12)
+def load_model(name="sentiment_ridge", *, validation=False):
+    if name not in MODEL_NAMES:
+        raise ValueError(f"Choose one of {MODEL_NAMES}.")
+    directory = Path(__file__).resolve().parent / "artifacts"
+    if validation:
+        directory /= "validation"
+    return joblib.load(directory / f"{name}.joblib")
+
+
+def my_prediction(row):
+    return load_model().predict_row(row)
+

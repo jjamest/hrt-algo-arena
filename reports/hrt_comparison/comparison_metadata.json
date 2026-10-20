@@ -1,0 +1,14 @@
+{
+  "development_sessions": 8000,
+  "holdout_sessions": 2000,
+  "fold_count": 5,
+  "fold_file": "/Users/mike/algoarean/data/backtest/cv_folds.csv",
+  "reference_sources": "Frozen copies under source_snapshot; source_manifest.json records exact hashes.",
+  "reference_files_changed_after_snapshot": [
+    "improved_model.py"
+  ],
+  "reference_effect_learning": "May use all 100 bars of training sessions; held-out sessions are excluded from fitting.",
+  "reference_prediction": "Only observed bars and news 0--49, with risk-adjusted position sizing.",
+  "capacity_experiment": "Development CV only; no candidate was selected using the 2,000-session holdout, and default models/submissions were not changed.",
+  "prediction_units": "Current models predict fractional returns; HRT models return risk-adjusted positions. Compare Sharpe, not forecast MSE across the two kinds."
+}
